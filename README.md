@@ -1,13 +1,13 @@
-# Hi, I'm Theodosis (Sakis) Tsiangas 👋
+# Hi, I'm Theodosis (Sakis) Tsiangas 
 
-**System Administrator & Cloud Infrastructure Specialist** — passionate about **AWS Cloud Engineering** ☁️
+**System Administrator & Cloud Infrastructure Specialist** — passionate about **AWS Cloud Engineering** 
 
-- 🏭 Day-to-day: on-prem → AWS server migrations, Microsoft 365 / Entra ID administration for ~250 users, Veeam backups, networking & security policies
-- 📜 **AWS Certified Cloud Practitioner** · **AWS Certified AI Practitioner** · *Solutions Architect Associate (SAA-C03) — in progress*
-- 🎓 BSc Computer Science, University of East London
-- 🌍 Greece · English C2
+-  Day-to-day: on-prem → AWS server migrations, Microsoft 365 / Entra ID administration for ~250 users, Veeam backups, networking & security policies
+-  **AWS Certified Cloud Practitioner** · **AWS Certified AI Practitioner** · *Solutions Architect Associate (SAA-C03) — in progress*
+-  BSc Computer Science, University of East London
+-  Greece · English C2
 
-## 🔧 What I work with
+##  What I work with
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
